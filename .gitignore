@@ -1,0 +1,28 @@
+# --- Output compilati dei Mod Tools (si rigenerano con Compile/Link) ---
+usermaps/*/zone/
+usermaps/*/*.ff
+usermaps/*/*.xpak
+usermaps/*/*.d3dbsp
+map_source/**/*.d3dprt
+map_source/**/*.map.bak
+map_source/**/*.autosave.map
+share/raw/
+
+# --- Workshop (si genera al momento della pubblicazione) ---
+usermaps/*/workshop.json.bak
+
+# --- Blender ---
+*.blend1
+*.blend2
+__pycache__/
+
+# --- Sistema / editor ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+*.log
+
+# --- Locali di ogni dev ---
+tools/bo3_path.local.txt
+.claude/settings.local.json
