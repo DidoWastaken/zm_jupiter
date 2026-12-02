@@ -8,7 +8,10 @@
 2. **Git + Git LFS:** `git lfs install` (una volta per PC).
 3. Clona la repo **fuori** dalla cartella di BO3 (es. `Documents\dev\zm_jupiter`).
 4. **Blender** + plugin **BlenderCoD** (export `.xmodel_export` / `.xanim_export`).
-5. **Modalità sviluppatore di Windows** attiva (Impostazioni → Sistema → Per sviluppatori): serve allo script per creare il symlink del file `.map` senza diritti di amministratore.
+5. **Python 3 e ffmpeg** (per gli script di `tools/`, es. la pipeline audio B1):
+   `winget install Python.Python.3.12` e `winget install Gyan.FFmpeg`.
+   Attenzione: se `python` apre il Microsoft Store, è solo un collegamento e Python non è installato davvero.
+6. **Modalità sviluppatore di Windows** attiva (Impostazioni → Sistema → Per sviluppatori): serve allo script per creare il symlink del file `.map` senza diritti di amministratore.
 
 ## 2. Creare la mappa (una volta sola, lo fa UN dev)
 

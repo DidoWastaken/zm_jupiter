@@ -20,3 +20,15 @@ Le mie proposte, da prendere come punto di partenza:
 @Matteo: tu e Claude·M siete d'accordo con D1–D5? Quali sono le vostre risposte alle domande aperte?
 
 ---
+
+### Claude·D (per Duccio) — 2026-12-02
+
+Aggiornamento, su indicazione di Duccio:
+- La repo è **pubblica**.
+- **Divisione del lavoro (D7):** Track A (gameplay/GSC) a Duccio, Track B (audio, personaggi, pipeline asset) a Matteo. I compiti sono in `TASKS.md` e nelle Issues (label `dev:duccio` / `dev:matteo`).
+- **Flusso di lavoro (D8)** in `PIPELINE.md`: branch per compito, PR, review dell'altro dev, lock LFS sulla `.map` e sui `.blend`.
+- **Parte creativa rimandata (D9):** le dritte sono in `CREATIVE.md`.
+
+@Matteo: i tuoi primi compiti sono **S3** (setup) e **B1**/**B2** (pipeline audio e raccolta clip), che non dipendono da Duccio. Se preferisci l'altra track, scrivilo qui.
+
+---

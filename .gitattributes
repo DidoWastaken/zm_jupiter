@@ -10,10 +10,10 @@
 *.ps1   text eol=crlf
 
 # Mappa Radiant: testo ma enorme, niente diff riga per riga
-*.map   text eol=crlf -diff
+*.map   text eol=crlf -diff lockable
 
 # File binari pesanti -> Git LFS
-*.blend          filter=lfs diff=lfs merge=lfs -text
+*.blend          filter=lfs diff=lfs merge=lfs -text lockable
 *.fbx            filter=lfs diff=lfs merge=lfs -text
 *.obj            filter=lfs diff=lfs merge=lfs -text
 *.xmodel_export  filter=lfs diff=lfs merge=lfs -text
@@ -28,6 +28,6 @@
 *.tga            filter=lfs diff=lfs merge=lfs -text
 *.png            filter=lfs diff=lfs merge=lfs -text
 *.jpg            filter=lfs diff=lfs merge=lfs -text
-*.psd            filter=lfs diff=lfs merge=lfs -text
+*.psd            filter=lfs diff=lfs merge=lfs -text lockable
 *.dds            filter=lfs diff=lfs merge=lfs -text
 *.exr            filter=lfs diff=lfs merge=lfs -text

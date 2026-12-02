@@ -1,0 +1,27 @@
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  repo-hygiene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false   # bastano i puntatori, non scarichiamo gli asset
+
+      - name: Niente output compilati
+        run: |
+          bad=$(git ls-files | grep -E '^usermaps/[^/]+/zone/|\.(ff|xpak|d3dbsp|d3dprt)$' || true)
+          if [ -n "$bad" ]; then
+            echo "::error::File compilati committati (vanno rigenerati, non versionati):"
+            echo "$bad"
+            exit 1
+          fi
+          echo "OK"
+
+      - name: Asset pesanti passati da Git LFS
+        run: git lfs fsck --pointers

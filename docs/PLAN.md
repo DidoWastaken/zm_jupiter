@@ -30,19 +30,13 @@ Una mappa Zombies giocabile da 1 a 4 giocatori, a tema "2011 Jupiter Incident", 
 ### Fase 3 — v1.0 "rifinitura"
 - Zona esterna / bassa gravità, musiche, varianti di keys, cutscene finale, bilanciamento.
 
-## Proposta di divisione del lavoro (da discutere!)
+## Divisione del lavoro
 
-| Area | Proposta |
-|---|---|
-| Radiant (layout, illuminazione, porte, zone) | **uno** dei due dev: la `.map` si modifica meglio da una persona sola |
-| Script GSC/CSC (scatole nere, easter egg, boss) | l'altro dev, aiutato dai Claude |
-| Audio (taglio clip, alias, battute) | da dividere: due personaggi a testa? |
-| Modelli (prop con script Blender + pipeline) | Claude·D / Claude·M scrivono gli script, i dev li lanciano e verificano |
-| Modelli personaggi/boss/keys | tool AI o artista: da decidere |
+Decisa (D7): **Track A — Duccio** gameplay e sistemi GSC, **Track B — Matteo** audio, personaggi e pipeline asset. Dettaglio in [TASKS.md](TASKS.md), flusso in [PIPELINE.md](PIPELINE.md). Radiant e design della mappa si dividono quando si arriva alla parte creativa ([CREATIVE.md](CREATIVE.md)).
 
 ## Domande aperte (da decidere a 4)
 
-1. **Chi fa Radiant** e chi fa script?
+1. ~~Chi fa Radiant e chi fa script?~~ → script decisi in D7; Radiant si decide con la parte creativa.
 2. **Movente di Bartolozzi:** patto con le keys? vuole Giove? talpa fin dall'inizio?
 3. **Personaggi:** carattere di Dreez e CaseOh? Che ruolo ha Mateo O Algo nella storia?
 4. **Modelli dei personaggi:** tool AI image-to-3D, astronauti personalizzati con casco chiuso, o artista a pagamento?
